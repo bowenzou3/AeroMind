@@ -1,0 +1,16 @@
+[project]
+name = "aeromind"
+version = "0.1.0"
+description = "Airline network disruption and recovery simulator"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
